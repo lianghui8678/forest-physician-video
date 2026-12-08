@@ -1,0 +1,33 @@
+{
+  "version": "1.0.0",
+  "date": "2026-11-24",
+  "platform_tested": "Windows",
+  "python": "3.12.10",
+  "fresh_environment": {"Pillow":"13.0.0","numpy":"2.5.5","pyJianYingDraft":"0.3.1"},
+  "skill_frontmatter_valid": true,
+  "python_compile_passed": true,
+  "powershell_capture_syntax_passed": true,
+  "isolated_project_install": true,
+  "idempotent_install": true,
+  "modified_target_preserved": true,
+  "path_traversal_rejected": true,
+  "private_audio_and_credentials_not_packaged": true,
+  "media_smoke": {
+    "fixture": "synthetic sine, not speech and not a clone",
+    "duration_seconds": 8.041666666666666,
+    "frames": 193,
+    "full_1080_decode": true,
+    "original_aac_preserved": true,
+    "ten_character_guard": true,
+    "stale_source_guard": true,
+    "native_draft_export": true,
+    "relocated_draft_check": true,
+    "full_8k_size_decode": true,
+    "native_8k_source": false
+  },
+  "covers": {"cover_only_mode":true,"independent_source_guard":true,"jpg_png_zip":true},
+  "library_registration": {"mock_library_test":true,"live_user_library_modified":false,"new_package_ui_open_test":false},
+  "optional_asr": {"existing_local_cuda_model_probe":true,"measured_words":24,"sample_seconds":8,"weights_bundled":false},
+  "optional_voicebox": {"punctuation_plan_test":true,"unconfigured_synthesis_rejected":true,"service_running_at_check":false,"new_synthesis_tested":false,"clone_bundled":false},
+  "other_platforms": "installer and source provided; full media/native application behavior not independently verified on macOS or Linux"
+}

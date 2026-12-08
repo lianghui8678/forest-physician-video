@@ -1,0 +1,4 @@
+interface:
+  display_name: "写实林间郎中视频工坊"
+  short_description: "原音保留、十字短字幕、应景骨骼画面、剪映可编辑草稿与视频号三张封面"
+  default_prompt: "使用 $forest-physician-video，按我的文案和指定原音制作写实林间郎中视频、剪映草稿与三张封面。"

@@ -1,0 +1,231 @@
+{
+  "skill": "forest-physician-video",
+  "version": "1.0.0",
+  "files": [
+    {
+      "path": "agents/openai.yaml",
+      "bytes": 330,
+      "sha256": "c767560502afc4ee7f65e3937067172f0e02bc9b1c2e31c6782fe75f136b2c1a"
+    },
+    {
+      "path": "assets/fonts/MaShanZheng-Regular.ttf",
+      "bytes": 5857936,
+      "sha256": "6d2546bb189c732a8ca29af9e22457b152387d158aa459e4ac2ce1e51788b7fb"
+    },
+    {
+      "path": "assets/fonts/OFL.txt",
+      "bytes": 4397,
+      "sha256": "d7bdb1cee215b689e23c2f95672a6084c790542170648267a55114103d756a08"
+    },
+    {
+      "path": "assets/reference/bone.png",
+      "bytes": 2235138,
+      "sha256": "c0fd52f9fd20d3cd56eac99adc591dc374584a0f0881c94108d98d502e609f49"
+    },
+    {
+      "path": "assets/reference/cover-example-02.jpg",
+      "bytes": 793810,
+      "sha256": "dba02c21e50719ac9e15ce5ce8724a0fb10bb82655ccf8a635969c9e360fca50"
+    },
+    {
+      "path": "assets/reference/cover-example-03.jpg",
+      "bytes": 841302,
+      "sha256": "98637c0cd41e56ba881eee4b8a3460fe0da6bf9f6c0871fd2a7ed7c4a327aac9"
+    },
+    {
+      "path": "assets/reference/cover-example.jpg",
+      "bytes": 804241,
+      "sha256": "229c1c460a00c07925bdce368bcbe95d76e63cee98293421178ed72897379483"
+    },
+    {
+      "path": "assets/reference/physician.png",
+      "bytes": 2548825,
+      "sha256": "55912b592b317e25f5d2f3a8bb3bf2cb365e55cf8ca24f14d150a1db5350bf5f"
+    },
+    {
+      "path": "references/audio-captions.md",
+      "bytes": 6039,
+      "sha256": "ff64220d211d1cf77194564e04c462d37d5314ae5d4248bc28f569734709724f"
+    },
+    {
+      "path": "references/covers.md",
+      "bytes": 3762,
+      "sha256": "b8042b51719de7bb154f62a361cae5a90e5dc17063803e4b6635c4489db721a0"
+    },
+    {
+      "path": "references/environment.md",
+      "bytes": 4710,
+      "sha256": "641128299f6b2fdb33cd6a21e660a7d3b2958ef8607a2ea49f71b0ab4a8c2a62"
+    },
+    {
+      "path": "references/full-workflow.md",
+      "bytes": 9174,
+      "sha256": "0245519f4d14b72b695ecac794d0af57f9852f8170a5c6a18c60229cb3510afd"
+    },
+    {
+      "path": "references/installation.md",
+      "bytes": 5193,
+      "sha256": "22f6ed74e1570155342932cf5835349481b519a9aec568c35442233a72bef2a5"
+    },
+    {
+      "path": "references/jianying.md",
+      "bytes": 4610,
+      "sha256": "47d51ddcae090187a029146a1bdf6099411b6f32d971bc48e7ac8697e1d96ecf"
+    },
+    {
+      "path": "references/quality-delivery.md",
+      "bytes": 4115,
+      "sha256": "0de779f1a1e24690695a842e33e58c7e8f17a9d9f8350113dd73418fea87f7f8"
+    },
+    {
+      "path": "references/revisions.md",
+      "bytes": 5269,
+      "sha256": "2eba92d499e3226f103fe85f660db23f9a110b23b9a5a87f109b90437d32ee8c"
+    },
+    {
+      "path": "references/schema.md",
+      "bytes": 6607,
+      "sha256": "47a0ed19c0a0302bbac0a8e46149ac728dac791d0a0afb4ad446278aa4d21d29"
+    },
+    {
+      "path": "references/testing.md",
+      "bytes": 3634,
+      "sha256": "bddd5851d33ffe6d94d4f4f218c58007701392248f2c63183c3fca796b91a593"
+    },
+    {
+      "path": "references/validation-report.json",
+      "bytes": 1554,
+      "sha256": "c1d1bc2c357ab587aac90f9b6bc014883a7249d00fd3cddc13977ec2def3a0d3"
+    },
+    {
+      "path": "references/visuals.md",
+      "bytes": 5332,
+      "sha256": "c45ac7dfe0b4fd20b5d9c943eccd05f3768e767ac4eaa8da8937543eab063f07"
+    },
+    {
+      "path": "requirements-asr.txt",
+      "bytes": 48,
+      "sha256": "0422edeaaf83f6e2a3a59a739142352a08ee214a3436520a3b1a9e2678073466"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 53,
+      "sha256": "9553cc94affa6da59c3357f1e207b4809b126a4fa0a983d35abab13f69c8712c"
+    },
+    {
+      "path": "scripts/bootstrap.py",
+      "bytes": 1723,
+      "sha256": "f38be0eb05c44df42cbc69bec91ad390bb2078c132c367a19f4101931fc51a47"
+    },
+    {
+      "path": "scripts/build_package.py",
+      "bytes": 2872,
+      "sha256": "d221842d821900d849141521cb1cedc563ea6b7aa4ba544a4c49f1d7d05ba255"
+    },
+    {
+      "path": "scripts/capture_jianying.ps1",
+      "bytes": 3958,
+      "sha256": "0d096dff603d6ac55dac93269cc11f5ab99354c891354cfd33d898db8a2132f2"
+    },
+    {
+      "path": "scripts/check_draft.py",
+      "bytes": 2220,
+      "sha256": "f146c0b415e374e305990f940ae927faf8d1a3f696005abefdc87ee6144440c1"
+    },
+    {
+      "path": "scripts/core/export_jianying.py",
+      "bytes": 13022,
+      "sha256": "56ebf843458639bccf3900790ab2c063808490177b34303953e17f6978278411"
+    },
+    {
+      "path": "scripts/core/pipeline.py",
+      "bytes": 21509,
+      "sha256": "d09deb1d4606cb96171b1e7dcd73fb6aef34e4fbfa464c75d015b7c12e35a6c3"
+    },
+    {
+      "path": "scripts/core/relocate-draft.py",
+      "bytes": 1114,
+      "sha256": "7acaea61c1ba8934fbb59028d510c8ba25952cb16a9856fded654aa2a85b971f"
+    },
+    {
+      "path": "scripts/core/speech_rhythm.py",
+      "bytes": 6636,
+      "sha256": "9ec2acd8a7cb4e568475db93027306aa74d7a3fdcd4f46698242dfa4d5e9fb20"
+    },
+    {
+      "path": "scripts/core/style.json",
+      "bytes": 1476,
+      "sha256": "0aa631b4a3570a5f51388715dbb89b7cb3fff6b8c378244a880c0e6b14e8ffda"
+    },
+    {
+      "path": "scripts/core/voicebox.example.json",
+      "bytes": 153,
+      "sha256": "99a251686b07a31e0ac16c2e332cbf8fbef16798e556818d3a6696cd75150a17"
+    },
+    {
+      "path": "scripts/core/voicebox_cli.py",
+      "bytes": 10280,
+      "sha256": "1680ed9a0e36348772f8f46224860da9f7551aa78ee603bb74f38fcd69630ec8"
+    },
+    {
+      "path": "scripts/export_8k.py",
+      "bytes": 2720,
+      "sha256": "5b6fb826f360d126323ad5f81afe680d05eae73656e67561aa3d73a72fd7c152"
+    },
+    {
+      "path": "scripts/install_skill.py",
+      "bytes": 2996,
+      "sha256": "134e3d729efccfac6dd0732cefefce5b296127b28c283c2dc196fd28051d5eca"
+    },
+    {
+      "path": "scripts/register_draft.py",
+      "bytes": 3664,
+      "sha256": "3659f722c4f8e343e261d48cadf861c8aa50ae1d9847c0bb20945e4253c9d1ab"
+    },
+    {
+      "path": "scripts/smoke_test.py",
+      "bytes": 4674,
+      "sha256": "267d6e71cb15f69197b83613579882aee46cdb6da8db0c2d70d68419d6b36380"
+    },
+    {
+      "path": "scripts/video_workflow.py",
+      "bytes": 27014,
+      "sha256": "8560f16219f1dd0baf078274629951720c1995bfa5772e5dcf84ca7436904583"
+    },
+    {
+      "path": "scripts/voicebox.py",
+      "bytes": 1255,
+      "sha256": "f900ca22f1feeacbda60ae76788767121b9628f834cfb006b1822b2ceb2c455f"
+    },
+    {
+      "path": "SKILL.md",
+      "bytes": 7812,
+      "sha256": "bb553a03b0a60598ee58c40e4f0f60918e3d287132a34a5e428592d605c111de"
+    },
+    {
+      "path": "templates/cover-briefs.example.json",
+      "bytes": 462,
+      "sha256": "9d720a4ba7405b3440330c9e65c7e9fe5925b409c8820aa0d2df7c75f24ad842"
+    },
+    {
+      "path": "templates/demo-script.txt",
+      "bytes": 78,
+      "sha256": "717f7beb1b34c02ea7ec3662c18c4a9639eaf98752d53fea0f8cdf9ea22e62b9"
+    },
+    {
+      "path": "templates/storyboard.example.json",
+      "bytes": 615,
+      "sha256": "7b8801bd0106d74c40da7e352a71cfef667590c1d808308a27f9a09b164e7dda"
+    },
+    {
+      "path": "templates/style.json",
+      "bytes": 1476,
+      "sha256": "0aa631b4a3570a5f51388715dbb89b7cb3fff6b8c378244a880c0e6b14e8ffda"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "bytes": 1490,
+      "sha256": "6676ec1d2b0c02556371854db190cc3d4d34a4c9b961399d98049e9f7776c128"
+    }
+  ]
+}
